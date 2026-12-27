@@ -1,0 +1,1 @@
+{"description":"Deterministic two-bot grid arena for the make.fun BotArena bounty.","engines":{"node":">=18"},"name":"makefun-botarena-entry","private":true,"scripts":{"start":"node src/cli.mjs --seed 42 --bot-a chaser --bot-b kiter --max-ticks 100","test":"node --test"},"type":"module","version":"1.0.0"}
